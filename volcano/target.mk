@@ -1,1 +1,2 @@
 IS_IOT_TARGET := true
+IS_BHS_ENABLED := true
